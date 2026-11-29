@@ -2,3 +2,8 @@
 __pycache__/
 lecture-notes/
 Homework/solutions/
+Homework/*_key.*
+Homework/*Problem_Bank*
+Homework/*_Exam.tex
+Homework/Fall2026_tree_points.png
+Homework/contour2.png
